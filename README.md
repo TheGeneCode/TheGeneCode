@@ -11,7 +11,7 @@ I'm a full-stack developer in Denver. I spent ten years building C#/.NET web app
 
 ## How I work
 
-I use Claude to plan features in managable pieces, then implement with linting, type checks and tests on every change. GitHub Actions handles testing and releases.
+I use Claude to plan features in manageable pieces, then implement with linting, type checks and tests on every change. GitHub Actions handles testing and releases.
 
 ## Elsewhere
 
